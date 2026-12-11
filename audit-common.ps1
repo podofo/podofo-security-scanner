@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Francesco Pretto
+# SPDX-License-Identifier: MIT
+
 <#
 .SYNOPSIS
 Helpers shared by podofo-recon-plan.ps1 and podofo-audit-targets.ps1.

@@ -1,4 +1,7 @@
 #!/usr/bin/env pwsh
+# SPDX-FileCopyrightText: 2026 Francesco Pretto
+# SPDX-License-Identifier: MIT
+
 <#
 .SYNOPSIS
 Prints the progress of the audit pass.

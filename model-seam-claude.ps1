@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Francesco Pretto
+# SPDX-License-Identifier: MIT
+
 <#
 .SYNOPSIS
 Claude implementation of the Invoke-ModelPrompt seam used by the audit scripts.
